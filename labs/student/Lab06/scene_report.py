@@ -25,9 +25,9 @@ def assess_scene(scene, max_cloud):
 def review_scenes(records, max_cloud):
     """Return a new scene_id/status dictionary for every input record."""
     # TASK C2: write a loop that assesses each scene and appends its result.
-    results = []
+    results = {}
     for scene in records:
-        results.append({scene["scene_id"] : assess_scene(scene,MAX_CLOUD)})
+        results[scene["scene_id"]] =  assess_scene(scene,max_cloud)
 
     return results
 
@@ -37,16 +37,16 @@ def summarize_results(results):
     counts = {"ELIGIBLE": 0, "CLOUDY": 0, "INVALID": 0}
 
     for element in results:
-        if results["status"] == "ELIGIBLE":
+        if results[element] == "ELIGIBLE":
             counts["ELIGIBLE"] += 1
-        elif results["status"] == "CLOUDY":
+        elif results[element] == "CLOUDY":
             counts["CLOUDY"] += 1
         else:
-            counts["INVALID"] += 1
+            counts["INVALID"] += 1   
 
     # TASK C3: write a loop that counts the status in each result dictionary.
     return counts
-
+    
 
 def main():
     """Load records, call the functions, and save and display the report."""
