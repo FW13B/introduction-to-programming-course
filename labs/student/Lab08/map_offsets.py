@@ -64,11 +64,11 @@ def summarize_stations(position_files, before_date, after_date):
 def draw_fault(saf_path):
     """Add the San Andreas Fault traces to the current figure."""
 
-    # D. Read the trace CSV and plot each segment in vertex order.
-    # trace = pd.read_csv(saf_path)
+    #D. Read the trace CSV and plot each segment in vertex order.
+    trace = pd.read_csv(saf_path)
     
     
-    #trace["segment_id"].unique()
+    trace["segment_id"].unique()
 
     raise NotImplementedError("Complete draw_fault in Part D before using --show-saf.")
 

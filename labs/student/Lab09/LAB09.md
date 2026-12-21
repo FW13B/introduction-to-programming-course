@@ -19,7 +19,7 @@ python pomm_noise.py
 
 If you later see `FileNotFoundError: data/POMM.NA.tenv3`, your terminal is in the wrong folder. Run `pwd` to check where you are, then `cd` into `Lab09`.
 
-## Look at the file first · 5 minutes
+## Look at the file first · 5 minutes 
 
 Open `data/POMM.NA.tenv3` in your editor. The first line names the columns. Every other line is one day. Count the columns of a data line, starting from 0:
 
